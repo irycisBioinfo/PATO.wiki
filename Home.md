@@ -201,7 +201,7 @@ and (3) target-in-query length coverage. In the context of cluster or
 linclust, the query is seen representative sequence and target is a
 member sequence. The `-cov-mode` flag also automatically sets the
 `cluster_mode`.
-<img src="cov_mode.png" alt="Coverage Mode" style="width:100.0%" />
+[[https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cov_mode.png]]
 
 #### Clustering modes
 
@@ -215,7 +215,7 @@ The Greedy Set cover (`cluster-mode = 0`) algorithm is an approximation
 for the NP-complete optimization problem called set cover.
 
 <figure>
-<img src="cluster-mode-setcover.png" alt="Set Cover clustering" style="width:70.0%" /><figcaption>Set Cover clustering</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-setcover.png" alt="Set Cover clustering" style="width:70.0%" /><figcaption>Set Cover clustering</figcaption>
 </figure>Greedy set cover works by iteratively selecting the node with
 most connections and all its connected nodes to form a cluster and
 repeating until all nodes are in a cluster. The greedy set cover is
