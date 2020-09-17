@@ -1,4 +1,4 @@
-[[man/figures/logo.png]]
+[[https://github.com/irycisBioinfo/PATO/blob/master/man/figures/logo.png]]
 
 Installation
 ============
