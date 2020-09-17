@@ -37,7 +37,7 @@ functions are specific for some kind of data. The primitive objet
 *mmseq* is a orthologous clustering that is used to build accnet object,
 annotate the genomes and characterize the core-, accessory- and
 pan-genome size (and dynamic).
-<img src="../man/figures/diagram.png" alt="PATO diagram" style="width:100.0%" />
+[[https://github.com/irycisBioinfo/PATO/blob/master/man/figures/diagram.png]]
 
 Usage
 =====
