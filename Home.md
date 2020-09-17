@@ -226,7 +226,7 @@ Connected component (`cluster_mode = 1`) uses transitive connection to
 cover more remote homologs.
 
 <figure>
-<img src="cluster-mode-connectedcomp.png" alt="Connected component clustering" style="width:70.0%" /><figcaption>Connected component clustering</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-connectedcomp.png" alt="Connected component clustering" style="width:70.0%" /><figcaption>Connected component clustering</figcaption>
 </figure>In connected component clustering starting at the mostly
 connected vertex, all vertices that are reachable in a breadth-first
 search are members of the cluster.
@@ -235,7 +235,7 @@ Greedy incremental (`cluster_mode = 2`) works analogous to CD-HIT
 clustering algorithm.
 
 <figure>
-<img src="cluster-mode-greedyincremental.png" alt="Greedy incremental clustering" style="width:70.0%" /><figcaption>Greedy incremental clustering</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-greedyincremental.png" alt="Greedy incremental clustering" style="width:70.0%" /><figcaption>Greedy incremental clustering</figcaption>
 </figure>Greedy incremental clustering takes the longest sequence
 (indicated by the size of the node) and puts all connected sequences in
 that cluster, then repeatedly the longest sequence of the remaining set
@@ -342,7 +342,7 @@ set a threshold of 0.06 (\~94% of ANI) to be considered as outlier.
 outl <- outliers(efaecium_mash_all,threshold = 0.06)
 ```
 
-![Outliers plot](./outliers.png)
+![Outliers plot](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/outliers.png)
 
 You can remove the outliers from `mash` or `accnet` objects
 
@@ -419,7 +419,7 @@ cp <- core_plots(efaecium_mm,reps = 10, threshold = 0.95, steps = 10)
 ```
 
 <figure>
-<img src="./core_plot.png" alt="Core Plots" style="width:100.0%" /><figcaption>Core Plots</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/core_plot.png" alt="Core Plots" style="width:100.0%" /><figcaption>Core Plots</figcaption>
 </figure>PATO can build a core-genome alignment to use with external
 software such as
 IQTree\[<a href="http://www.iqtree.org/" class="uri">http://www.iqtree.org/</a>\],
@@ -462,7 +462,7 @@ And then we can read the output file to import to our R enviroment and
 plot the result.
 
 ``` r
-core_tree = read.tree("core.aln.treefile")
+core_tree <- read.tree("core.aln.treefile")
 core_tree %>% midpoint.root() %>% ggtree()
 ```
 
@@ -517,7 +517,7 @@ export_to_gephi(efaecium_accnet_nr, "accnet800", cluster = ef_800_cl)
 ```
 
 <figure>
-<img src="Accnet_800.png" alt="Accnet of 800 non redundant E. faecium strains" style="width:100.0%" /><figcaption>Accnet of 800 non redundant <em>E. faecium</em> strains</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/Accnet_800.png" alt="Accnet of 800 non redundant E. faecium strains" style="width:100.0%" /><figcaption>Accnet of 800 non redundant <em>E. faecium</em> strains</figcaption>
 </figure>To perform the enrichment analysis we use:
 
 ``` r
@@ -550,7 +550,7 @@ accnet_with_padj(accnet_enr_result) %>% export_to_gephi("accnet800.padj", cluste
 ```
 
 <figure>
-<img src="Accnet_800_enr.png" alt="Accnet network with enrichment analysis add. Edge color are proportional to the p-value (adjusted)" style="width:100.0%" /><figcaption>Accnet network with enrichment analysis add. Edge color are proportional to the p-value (adjusted)</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/Accnet_800_enr.png" alt="Accnet network with enrichment analysis add. Edge color are proportional to the p-value (adjusted)" style="width:100.0%" /><figcaption>Accnet network with enrichment analysis add. Edge color are proportional to the p-value (adjusted)</figcaption>
 </figure>PATO also include some functions to study the genes/proteins
 distribution: `singles()`, `twins()` and `conicidents()`.
 
@@ -600,7 +600,7 @@ packages as `ggtree`.
 ggtree(mash_tree_NJ) + geom_tippoint()
 ```
 
-![Neighbour Joining tree](./tree.png)
+![Neighbour Joining tree](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/tree.png)
 
 Using others external packages, we can compare the arragement of the
 pangenom (`mash` data) against the accessory genome (`accnet`)
@@ -610,7 +610,7 @@ library(dendextend)
 tanglegram(ladderize(mash_tree_upgma), ladderize(accnet_tree_upgma), fast = TRUE)
 ```
 
-<img src="./tanglegram.png" style="width:100.0%" />
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/tanglegram.png" style="width:100.0%" />
 
 Some Maximun Likelyhood inference trees software accept,as input, binary
 data (0-1) alignments.So, we can use accessory data (*accnet*) to infere
@@ -624,11 +624,11 @@ And then you can use it as input alignment
 Again, we can import to R and plot it.
 
 ``` r
-acc_tree = read.tree("acc.aln.treefile")
+acc_tree <- read.tree("acc.aln.treefile")
 acc_tree %>% midpoint.root() %>% ggtree()
 ```
 
-![ML tree of accessory genome](acc_ml_tree.png)
+![ML tree of accessory genome](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/acc_ml_tree.png)
 
 This kind of alignments can be very large. Most of the times accessory
 genomes contains a lot of spurious genes/proteins that do not add
@@ -673,7 +673,7 @@ export_to_gephi(knnn_mash_50_w_r,file = "knnn_50_w_r.tsv")
 ```
 
 <figure>
-<img src="./gephi.png" alt="Gephi visualization of the K-NNN with 50 neighbours" style="width:100.0%" /><figcaption>Gephi visualization of the K-NNN with 50 neighbours</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/gephi.png" alt="Gephi visualization of the K-NNN with 50 neighbours" style="width:100.0%" /><figcaption>Gephi visualization of the K-NNN with 50 neighbours</figcaption>
 </figure>If you want, you can use the internal function
 `plot_knnn_network()` to visualize the network. This funtion uses
 `igraph` layouts algorith to arrange the network and `threejs` package
@@ -684,7 +684,7 @@ plot_knnn_network(knnn_mash_50_w_r)
 ```
 
 <figure>
-<img src="./knnn_plot.png" alt="Threejs visualization of the K-NNN with 50 neighbours" style="width:100.0%" /><figcaption>Threejs visualization of the K-NNN with 50 neighbours</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/knnn_plot.png" alt="Threejs visualization of the K-NNN with 50 neighbours" style="width:100.0%" /><figcaption>Threejs visualization of the K-NNN with 50 neighbours</figcaption>
 </figure>PATO includes a different clustering methods for different kind
 of data (objects). `clustering()` function joins all the different
 approaches to make easier the process. For `mash` and `accnet`objects we
@@ -745,13 +745,13 @@ umap_mash <- umap_plot(efaecium_mash)
 ```
 
 <figure>
-<img src="umap_wo_colors.png" alt="UMAP visualization for MASH data" style="width:80.0%" /><figcaption>UMAP visualization for MASH data</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/umap_wo_colors.png" alt="UMAP visualization for MASH data" style="width:80.0%" /><figcaption>UMAP visualization for MASH data</figcaption>
 </figure>``` r
 umap_mash <- umap_plot(efaecium_mash, cluster = ef_cl_mclust_umap)
 ```
 
 <figure>
-<img src="umap_w_colors.png" alt="UMAP visualization with cluster definition" style="width:80.0%" /><figcaption>UMAP visualization with cluster definition</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/umap_w_colors.png" alt="UMAP visualization with cluster definition" style="width:80.0%" /><figcaption>UMAP visualization with cluster definition</figcaption>
 </figure>We also can use `plot_knnn_network()` to visualize the network
 clustering results.
 
@@ -761,7 +761,7 @@ plot_knnn_network(knnn_mash_25_wo_r, cluster = cl_louvain, edge.alpha = 0.1)
 ```
 
 <figure>
-<img src="knnn_plot_w_cluster.png" alt="K-NNN with clustering results" style="width:100.0%" /><figcaption>K-NNN with clustering results</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/knnn_plot_w_cluster.png" alt="K-NNN with clustering results" style="width:100.0%" /><figcaption>K-NNN with clustering results</figcaption>
 </figure>Annotation
 ----------
 
@@ -813,7 +813,7 @@ network_of_annotation(annotation %>% filter(DataBase =="AbR"), min_identity = 0.
 ```
 
 <figure>
-<img src="./annotation_network.png" alt="Gephi visualization of the network of AbR genes" style="width:100.0%" /><figcaption>Gephi visualization of the network of AbR genes</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/annotation_network.png" alt="Gephi visualization of the network of AbR genes" style="width:100.0%" /><figcaption>Gephi visualization of the network of AbR genes</figcaption>
 </figure>Pangenomes Analysis
 -------------------
 
@@ -866,7 +866,7 @@ We chose as species name the specie most frequent in each cluster. Then
 usin Gephi we visualiza the network.
 
 <figure>
-<img src="pangenomes.png" alt="Pangenomes network of firmicutes: Gephi visualization" style="width:100.0%" /><figcaption>Pangenomes network of firmicutes: Gephi visualization</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/pangenomes.png" alt="Pangenomes network of firmicutes: Gephi visualization" style="width:100.0%" /><figcaption>Pangenomes network of firmicutes: Gephi visualization</figcaption>
 </figure>Other way to visualize the results is a heatmap of the
 sharedness among the pangenoms. PATO includes the function sharedness to
 visualize this result. To visualize the `data.table` result from
@@ -893,5 +893,5 @@ pheatmap::pheatmap(sh,clustering_method = "ward.D2", clustering_distance_cols = 
 ```
 
 <figure>
-<img src="Heatmap_sharedness.png" alt="Sharedness heatmap" style="width:100.0%" /><figcaption>Sharedness heatmap</figcaption>
+<img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/Heatmap_sharedness.png" alt="Sharedness heatmap" style="width:100.0%" /><figcaption>Sharedness heatmap</figcaption>
 </figure>
