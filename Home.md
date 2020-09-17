@@ -762,7 +762,9 @@ plot_knnn_network(knnn_mash_25_wo_r, cluster = cl_louvain, edge.alpha = 0.1)
 
 <figure>
 <img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/knnn_plot_w_cluster.png" alt="K-NNN with clustering results" style="width:100.0%" /><figcaption>K-NNN with clustering results</figcaption>
-</figure>Annotation
+</figure>
+
+Annotation
 ----------
 
 PATO has a function to annotate the Antibiotic Resistance Genes and the
@@ -814,7 +816,9 @@ network_of_annotation(annotation %>% filter(DataBase =="AbR"), min_identity = 0.
 
 <figure>
 <img src="https://github.com/irycisBioinfo/PATO/blob/master/vignettes/annotation_network.png" alt="Gephi visualization of the network of AbR genes" style="width:100.0%" /><figcaption>Gephi visualization of the network of AbR genes</figcaption>
-</figure>Pangenomes Analysis
+</figure>
+
+Pangenomes Analysis
 -------------------
 
 PATO is designed even to analyze the relationship among pangenomes of
