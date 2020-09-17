@@ -1,4 +1,4 @@
-<img src="/man/figures/logo.png" style="width:100.0%" />
+[[man/figures/logo.png]]
 
 Installation
 ============
