@@ -1,5 +1,5 @@
 
-![](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/logo.png){width=100%}
+![](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/logo.png)
 
 
 # Installation
@@ -23,7 +23,7 @@ PATO is a R package designed to analyze pangenomes (set of genomes) intra or int
 
 These software can handle thousands of genomes using conventional computers without the necessity to use on a HPC facilities. PATO can analyze data in mash distance format (whole genome) or accnet format (accessory genome) Most of the functions can handle both objects. Some functions are specific for some kind of data. The primitive object *mmseq* is a orthologous clustering that is used to build accnet object, annotate the genomes and characterize the core-, accessory- and pan-genome size (and dynamic). 
 
-![PATO diagram](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/diagram.png){width=100%}
+![PATO diagram](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/diagram.png)
 
 
 # Usage
@@ -118,27 +118,27 @@ The `mmseq` object is key in the analysis of the pangenome definition (core, acc
 (this section has been extracted from https://github.com/soedinglab/MMseqs2/wiki)
 
 MMseqs2 has three modes to control the sequence length overlap "coverage": (0) bidirectional, (1) target coverage, (2) query coverage and (3) target-in-query length coverage. In the context of cluster or linclust, the query is seen representative sequence and target is a member sequence. The `-cov-mode` flag also automatically sets the `cluster_mode`.
-![Coverage Mode](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cov_mode.png){width=100%}
+![Coverage Mode](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cov_mode.png)
 
 #### Clustering modes
 All clustering modes transform the alignment results into an undirected graph. In this graph notation, each vertex (i.e. node) represents a sequence, which is connected to other sequences by edges. An edge between a pair of sequences is introduced if the alignment criteria (e.g. `identity`, `coverage` and `evalur`) are fulfilled.
 
 The Greedy Set cover (`cluster-mode = 0`) algorithm is an approximation for the NP-complete optimization problem called set cover. 
 
-![Set Cover clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-setcover.png){width=70%}
+![Set Cover clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-setcover.png)
 
 Greedy set cover works by interactively selecting the node with most connections and all its connected nodes to form a cluster and repeating until all nodes are in a cluster.
 The greedy set cover is followed by a reassignment step. A Cluster member is assigned to another cluster centroid if their alignment score was higher. 
 
 Connected component (`cluster_mode = 1`) uses transitive connection to cover more remote homologous.
 
-![Connected component clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-connectedcomp.png){width=70%}
+![Connected component clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-connectedcomp.png)
 
 In connected component clustering starting at the mostly connected vertex, all vertices that are reachable in a breadth-first search are members of the cluster.
 
 Greedy incremental (`cluster_mode = 2`) works analogous to CD-HIT clustering algorithm. 
 
-![Greedy incremental clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-greedyincremental.png){width=70%}
+![Greedy incremental clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-greedyincremental.png)
 
 Greedy incremental clustering takes the longest sequence (indicated by the size of the node) and puts all connected sequences in that cluster, then repeatedly the longest sequence of the remaining set forms the next cluster.
 
@@ -624,7 +624,7 @@ annot = res$members %>%
 ```
 We chose as species name the specie most frequent in each cluster. Then usin Gephi we visualiza the network.
 
-![Pangenomes network of firmicutes: Gephi visualization](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/pangenomes.png){width=100%}
+![Pangenomes network of firmicutes: Gephi visualization](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/pangenomes.png)
 
 Other way to visualize the results is a heatmap of the sharedness among the pangenoms. PATO includes the function sharedness to visualize this result. To visualize the `data.table` result from `sharedness()` function we can use the package `pheatmap`. As the input value of `pheatmap` can be only a matrix we must first transform our result into a matrix:
 
