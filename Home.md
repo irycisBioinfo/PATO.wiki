@@ -1,8 +1,6 @@
 
 ![](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/logo.png)
 
-![](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/logo.png)
-
 # Introduction
 
 PATO is a R package designed to analyze pangenomes (set of genomes) intra or inter 
