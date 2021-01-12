@@ -678,7 +678,7 @@ visualize both `mash` and `accnet` data as a tree. In the caso of `accnet`
 data, first PATO calculate a distance matrix using the presence/absence matrix 
 in combination with Jaccard distance. The function `similarity_tree()` implement
 different methods to build the dendrogram. Phylogenetic aproaches such as 
-Neighbour Joining, FastME:Minimun Evolution and  hierarchical clustering method 
+Neighbor Joining, FastME:Minimun Evolution and  hierarchical clustering method 
 such us complete linkage, UPGMA, Ward's mininum variance, and WPGMC.
 ```{r eval=FALSE, include=TRUE}
 mash_tree_fastme <- similarity_tree(ecoli_mash)
@@ -691,7 +691,7 @@ The output has a `phylo` format, so can be visualize with external packages as
 ```{r eval=FALSE, include=TRUE}
 mash_tree_fastme %>% midpoint %>% ggtree(layout = "circular") %<+% annot_tree + geom_tippoint(aes(color = organism_name))
 ```
-![Neighbour Joining tree](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/tree_mash.png)
+![Neighbor Joining tree](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/tree_mash.png)
 
 Using others external packages, we can compare the arragement of the pangenom 
 (`mash` data) against the accessory genome (`accnet`)
@@ -739,20 +739,20 @@ the alingment length and improves computational times.
 
 PATO has a set of function to visualize data. We have saw the tree but algo 
 implements methods to visualize as networks the relationships among genomes. 
-**K-Nearest Neighbour Networks** is a representation of the realtionship of the 
+**K-Nearest Neighbor Networks** is a representation of the realtionship of the 
 data in a network plot. This function (`knnn()`) builds a network linking each 
-genome with their *K* best neighbours instead of chose a distance threshold. 
+genome with their *K* best neighbors instead of chose a distance threshold. 
 This approach minimize the clutering of the network and tries to create a 
-connected network. The method can chose the *K* best neighbours with or without 
+connected network. The method can chose the *K* best neighbors with or without 
 repetitions. That means that if **`repeats=FALSE`** each node are linked with 
-the best *K* neighbours that **does be not linked yet** with the node.
+the best *K* neighbors that **does be not linked yet** with the node.
 ```{r eval=FALSE, include=TRUE}
 
-# K-NNN with 10 neighbours and with repetitions
+# K-NNN with 10 neighbors and with repetitions
 knnn_mash_10_w_r <- knnn(ecoli_mash,n=10, repeats = TRUE)
-# K-NNN with 25 neighbours and with repetitions
+# K-NNN with 25 neighbors and with repetitions
 knnn_mash_25_w_r <- knnn(ecoli_mash,n=25, repeats = TRUE)
-# K-NNN with 50 neighbours and with repetitions
+# K-NNN with 50 neighbors and with repetitions
 knnn_mash_50_w_r <- knnn(ecoli_mash,n=50, repeats = TRUE)
 
 ```
@@ -767,7 +767,7 @@ use the external software Gephi (https://gephi.org/). You can use the function
 ```{r eval=FALSE, include=TRUE}
 export_to_gephi(knnn_mash_50_w_r,file = "knnn_50_w_r.tsv")
 ```
-![Gephi visualization of the K-NNN with 50 neighbours](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/gephi.png)
+![Gephi visualization of the K-NNN with 50 neighbors](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/gephi.png)
 
 If you want, you can use the internal function `plot_knnn_network()` to 
 visualize the network. This funtion uses `igraph` layouts algorith to arrange 
@@ -777,7 +777,7 @@ the network and `threejs` package to draw and explore the network.
 plot_knnn_network(knnn_mash_50_w_r)
 ```
 
-![Threejs visualization of the K-NNN with 50 neighbours](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/knnn_plot.png)
+![Threejs visualization of the K-NNN with 50 neighbors](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/knnn_plot.png)
 
 
 PATO includes a different clustering methods for different kind of data 
