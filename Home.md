@@ -149,7 +149,7 @@ bidirectional, (1) target coverage, (2) query coverage and (3) target-in-query
 length coverage. In the context of cluster or linclust, the query is seen 
 representative sequence and target is a member sequence. The `-cov-mode` flag 
 also automatically sets the `cluster_mode`.
-![Coverage Mode](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cov_mode.png){width=100%}
+![Coverage Mode](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cov_mode.png)
 
 ### Clustering modes
 All clustering modes transform the alignment results into an undirected graph. 
@@ -161,7 +161,7 @@ are fulfilled.
 The Greedy Set cover (`cluster-mode = 0`) algorithm is an approximation for 
 the NP-complete optimization problem called set cover. 
 
-![Set Cover clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-setcover.png){width=70%}
+![Set Cover clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-setcover.png)
 
 Greedy set cover works by interactively selecting the node with most connections 
 and all its connected nodes to form a cluster and repeating until all nodes are 
@@ -173,7 +173,7 @@ assigned to another cluster centroid if their alignment score was higher.
 Connected component (`cluster_mode = 1`) uses transitive connection to cover 
 more remote homologous.
 
-![Connected component clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-connectedcomp.png){width=70%}
+![Connected component clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-connectedcomp.png)
 
 In connected component clustering starting at the mostly connected vertex, all 
 vertices that are reachable in a breadth-first search are members of the cluster.
@@ -181,7 +181,7 @@ vertices that are reachable in a breadth-first search are members of the cluster
 Greedy incremental (`cluster_mode = 2`) works analogous to CD-HIT clustering 
 algorithm. 
 
-![Greedy incremental clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-greedyincremental.png){width=70%}
+![Greedy incremental clustering](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/cluster-mode-greedyincremental.png)
 
 Greedy incremental clustering takes the longest sequence (indicated by the size 
 of the node) and puts all connected sequences in that cluster, then repeatedly 
@@ -1305,7 +1305,7 @@ write_delim(annot,"../pangenomes_gephi_extra_annot.tsv",delim = "\t", col_names 
 We chose as species name the specie most frequent in each cluster. Then usin 
 Gephi we visualiza the network.
 
-![Pangenomes network of firmicutes: Gephi visualization](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/pangenomes.png){width=100%}
+![Pangenomes network of firmicutes: Gephi visualization](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/pangenomes.png)
 
 Other way to visualize the results is a heatmap of the sharedness among the 
 pangenoms. PATO includes the function sharedness to visualize this result. 
