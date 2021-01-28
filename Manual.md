@@ -218,7 +218,7 @@ PATO includes internal functions and other wrap functions that calls external
 binaries. We split the functions into 4 categories: *Main Functions*,
 *Analysis Functions*, *Quality Control* and *Visualization*.
 
-![](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/FunctionsTable.png){height=70%}
+![](https://github.com/irycisBioinfo/PATO/blob/master/vignettes/FunctionsTable.png)
 
 ### Main Functions
 
